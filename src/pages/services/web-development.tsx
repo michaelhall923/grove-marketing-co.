@@ -28,6 +28,16 @@ const mainPortfolioItems = [
       'https://cdn.builder.io/api/v1/image/assets%2F04a66a34a825475f879a3a1be1673b31%2Ff7853fd5449740c3afc185e2bb475f2f',
   },
   {
+    title: 'Hilltop Skaneateles',
+    url: 'https://hilltopskaneateles.com/',
+    imageUrl: hilltop.url,
+  },
+  {
+    title: 'Bond Group Enterprises',
+    url: 'https://bondgroupenterprises.com/',
+    imageUrl: bondGroup.url,
+  },
+  {
     title: 'WYLDR',
     url: 'https://wyldr.com/',
     imageUrl:
@@ -89,16 +99,6 @@ const mainPortfolioItems = [
     title: 'Great Lakes Castaway',
     url: 'https://greatlakescastaway.com/',
     imageUrl: greatLakes.url,
-  },
-  {
-    title: 'Hilltop Skaneateles',
-    url: 'https://hilltopskaneateles.com/',
-    imageUrl: hilltop.url,
-  },
-  {
-    title: 'Bond Group Enterprises',
-    url: 'https://bondgroupenterprises.com/',
-    imageUrl: bondGroup.url,
   },
 ];
 

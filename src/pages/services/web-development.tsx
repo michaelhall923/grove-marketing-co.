@@ -11,6 +11,8 @@ import everglades from '@/assets/web-development/evergladesranch.jpg.asset.json'
 import marineDex from '@/assets/web-development/mymarinedex.jpg.asset.json';
 import castawayTx from '@/assets/web-development/castawaycustomstx.jpg.asset.json';
 import greatLakes from '@/assets/web-development/greatlakescastaway.jpg.asset.json';
+import hilltop from '@/assets/web-development/hilltopskaneateles.png.asset.json';
+import bondGroup from '@/assets/web-development/bondgroupenterprises.png.asset.json';
 
 const mainPortfolioItems = [
   {
@@ -24,12 +26,6 @@ const mainPortfolioItems = [
     url: 'https://taprootfields.com/',
     imageUrl:
       'https://cdn.builder.io/api/v1/image/assets%2F04a66a34a825475f879a3a1be1673b31%2Ff7853fd5449740c3afc185e2bb475f2f',
-  },
-  {
-    title: 'Legacy of Launch',
-    url: 'https://legacyoflaunch.org/',
-    imageUrl:
-      'https://cdn.builder.io/api/v1/image/assets%2F04a66a34a825475f879a3a1be1673b31%2Ff8d2574c7f4f42d08aa02c90c5d58cbd',
   },
   {
     title: 'WYLDR',
@@ -93,6 +89,16 @@ const mainPortfolioItems = [
     title: 'Great Lakes Castaway',
     url: 'https://greatlakescastaway.com/',
     imageUrl: greatLakes.url,
+  },
+  {
+    title: 'Hilltop Skaneateles',
+    url: 'https://hilltopskaneateles.com/',
+    imageUrl: hilltop.url,
+  },
+  {
+    title: 'Bond Group Enterprises',
+    url: 'https://bondgroupenterprises.com/',
+    imageUrl: bondGroup.url,
   },
 ];
 

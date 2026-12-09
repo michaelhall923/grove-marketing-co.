@@ -28,6 +28,17 @@ const mainPortfolioItems = [
       'https://cdn.builder.io/api/v1/image/assets%2F04a66a34a825475f879a3a1be1673b31%2Ff7853fd5449740c3afc185e2bb475f2f',
   },
   {
+    title: 'Key West Candle & Bath Co.',
+    url: 'https://keywestcandleandbathco.com/',
+    imageUrl: keyWest.url,
+  },
+  {
+    title: 'Footprint by Lalonde',
+    url: 'https://bookfootprint.com/',
+    imageUrl:
+      'https://cdn.builder.io/api/v1/image/assets%2F04a66a34a825475f879a3a1be1673b31%2F0df67398e46343a89598e84a4bcacccc',
+  },
+  {
     title: 'Hilltop Skaneateles',
     url: 'https://hilltopskaneateles.com/',
     imageUrl: hilltop.url,
@@ -48,17 +59,6 @@ const mainPortfolioItems = [
     url: 'https://peaklignpartners.com/',
     imageUrl:
       'https://cdn.builder.io/api/v1/image/assets%2F04a66a34a825475f879a3a1be1673b31%2Fbb776c6d37c8404faf1c4eb6f3e7f42a',
-  },
-  {
-    title: 'Footprint by Lalonde',
-    url: 'https://bookfootprint.com/',
-    imageUrl:
-      'https://cdn.builder.io/api/v1/image/assets%2F04a66a34a825475f879a3a1be1673b31%2F0df67398e46343a89598e84a4bcacccc',
-  },
-  {
-    title: 'Key West Candle & Bath Co.',
-    url: 'https://keywestcandleandbathco.com/',
-    imageUrl: keyWest.url,
   },
   {
     title: 'Tailwater Lodge',
